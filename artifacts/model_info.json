@@ -1,0 +1,9 @@
+{
+  "model_name": "Random Forest",
+  "target": "cardio",
+  "target_mapping": {
+    "0": "No cardiovascular disease",
+    "1": "Cardiovascular disease"
+  },
+  "age_input_unit": "years"
+}
